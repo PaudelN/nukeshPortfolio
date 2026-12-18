@@ -2,8 +2,7 @@ import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import Lenis from "lenis";
 import Typed from "typed.js";
-
-gsap.registerPlugin(ScrollTrigger);
+clearProps: ("transform", gsap.registerPlugin(ScrollTrigger));
 
 new Typed("#typed", {
   strings: [
